@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+.cache/
+build/
+managed_components/
+sdkconfig.esp32s3dev
+sdkconfig.old
+*.bak
